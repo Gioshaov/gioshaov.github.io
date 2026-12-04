@@ -156,16 +156,16 @@ footer h2{font-size:clamp(24px,3.4vw,32px)}
       <div class="roles">
         <span class="role">QA Lead</span>
         <span class="role">Test Automation</span>
-        <span class="role">AI-Assisted QA</span>
+        <span class="role">Agentic QA</span>
         <span class="role">Fintech</span>
       </div>
       <h1>Giorgi Shaoshvili</h1>
       <p class="thesis">I take messy, undefined situations and build working systems out of them, from scratch.</p>
-      <p class="sub">7+ years testing fintech platforms: loan origination and servicing, private capital markets. I build QA functions, migrate test suites, and put AI to work in test design.</p>
+      <p class="sub">7+ years testing fintech platforms: loan origination and servicing, private capital markets. I build QA functions, migrate test suites, and build AI agents that write, review and triage tests.</p>
       <div class="contact">
         <button class="copy" id="copy-email" type="button" aria-label="Copy email address">shaoshvili.giorgi@gmail.com <small id="copy-hint">copy</small></button>
         <a class="copy" href="https://www.linkedin.com/in/giorgi-shaoshvili" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <span class="avail"><span class="dot" aria-hidden="true"></span>Tbilisi, Georgia · open to remote and EU relocation</span>
+        <span class="avail"><span class="dot" aria-hidden="true"></span>Tbilisi, Georgia · open to remote and relocation</span>
       </div>
       <div class="ctas">
         <a class="btn primary" href="#work">See selected work</a>
@@ -212,9 +212,9 @@ footer h2{font-size:clamp(24px,3.4vw,32px)}
       </article>
       <article class="card">
         <span class="ctx">Mortgage Automator · QA Lead · 2026</span>
-        <h3>AI-assisted test design</h3>
-        <p>Built a workflow with Claude and Atlassian and Playwright MCP that turns Jira tickets and Confluence specs into Zephyr Scale–ready test cases. In use on live tickets, with every case reviewed before it ships.</p>
-        <div class="result"><strong>Jira → Zephyr</strong><span class="label">Tickets to ready test cases</span></div>
+        <h3>Agentic test design</h3>
+        <p>Built a two-agent pipeline with Claude and Atlassian and Playwright MCP: one agent turns Jira tickets and Confluence specs into Zephyr Scale test cases, a reviewer agent checks them against the requirements and lists anything missed, and approved cases get automated in Playwright. Used daily by the whole QA team.</p>
+        <div class="result"><strong>Ticket → test → code</strong><span class="label">Generator, reviewer, human approval</span></div>
       </article>
       <article class="card">
         <span class="ctx">Mortgage Automator · Analyst → Lead · 2022–2026</span>
@@ -225,10 +225,16 @@ footer h2{font-size:clamp(24px,3.4vw,32px)}
       <article class="card">
         <span class="ctx">Rigify · Co-founder · 2026</span>
         <h3>An AI booking assistant, tested like a product</h3>
-        <p>A Next.js, TypeScript and Supabase booking app with Claude tool-calling assistants on the web, in Instagram DMs and by voice. Playwright E2E suite runs in GitHub Actions.</p>
-        <div class="result"><strong>3 channels</strong><span class="label">Web · Instagram DM · Voice</span><a class="out" href="https://rigify.ge" target="_blank" rel="noopener">rigify.ge ↗</a></div>
+        <p>A Next.js, TypeScript and Supabase booking app with Claude tool-calling assistants on the web and in Instagram DMs that check availability, book, reschedule and cancel. Its non-deterministic answers are tested with a golden set of prompts and adversarial ones (prompt injection, data exposure).</p>
+        <div class="result"><strong>4 tools</strong><span class="label">Availability · Book · Reschedule · Cancel</span><a class="out" href="https://rigify.ge" target="_blank" rel="noopener">rigify.ge ↗</a></div>
       </article>
       <article class="card">
+        <span class="ctx">Rigify · CI triage agent · 2026</span>
+        <h3>A read-only agent that triages failed runs</h3>
+        <p>When the Playwright suite fails on a pull request, a Claude Agent SDK agent in GitHub Actions reads the report, logs and code, classifies the failure as a product bug, test bug, environment issue or unclear, and posts its evidence and next steps on the PR. Read-only, and it never blocks the build.</p>
+        <div class="result"><strong>3 / 3</strong><span class="label">Planted failures classified correctly</span></div>
+      </article>
+      <article class="card" style="grid-column:1/-1">
         <span class="ctx">Katipult Technology · QA Tester · 2019–2022</span>
         <h3>Capital markets platform, web and mobile</h3>
         <p>Built and maintained Cypress automation, ran system, regression and UAT cycles, and tested the web platform and mobile app across browsers and devices.</p>
@@ -244,7 +250,7 @@ footer h2{font-size:clamp(24px,3.4vw,32px)}
     <div class="services">
       <div class="svc"><h3>QA leadership</h3><p>Stand up a QA function: process, documentation, hiring, training, release sign-off.</p><div class="tags"><span class="chip">Strategy</span><span class="chip">Hiring</span><span class="chip">Releases</span></div></div>
       <div class="svc"><h3>Test automation</h3><p>Migrate or build suites that the team trusts, wired into CI.</p><div class="tags"><span class="chip">Playwright</span><span class="chip">Cypress</span><span class="chip">CI/CD</span></div></div>
-      <div class="svc"><h3>AI in QA</h3><p>Use LLMs where they save real time, with review built in so they don't hide mistakes.</p><div class="tags"><span class="chip">Claude</span><span class="chip">MCP</span><span class="chip">Test design</span></div></div>
+      <div class="svc"><h3>AI in QA</h3><p>Use LLMs where they save real time, with review built in so they don't hide mistakes.</p><div class="tags"><span class="chip">Agents</span><span class="chip">MCP</span><span class="chip">Evals</span></div></div>
       <div class="svc"><h3>Fintech testing</h3><p>Precise testing of lending, payments and investor logic, down to the edge cases.</p><div class="tags"><span class="chip">Lending</span><span class="chip">APIs</span><span class="chip">SQL</span></div></div>
     </div>
   </section>
@@ -255,7 +261,7 @@ footer h2{font-size:clamp(24px,3.4vw,32px)}
     </div>
     <div class="toolbox">
       <div class="trow"><span class="label">Automation</span><div><span class="chip">Playwright</span><span class="chip">Selenium (Java)</span><span class="chip">Cypress</span><span class="chip">Appium</span><span class="chip">BrowserStack</span></div></div>
-      <div class="trow"><span class="label">AI</span><div><span class="chip">Claude</span><span class="chip">Claude Code</span><span class="chip">Codex review</span><span class="chip">Atlassian MCP</span><span class="chip">Playwright MCP</span></div></div>
+      <div class="trow"><span class="label">AI</span><div><span class="chip">Claude</span><span class="chip">Claude Code</span><span class="chip">Claude Agent SDK</span><span class="chip">Codex review</span><span class="chip">Atlassian MCP</span><span class="chip">Playwright MCP</span></div></div>
       <div class="trow"><span class="label">API, data, infra</span><div><span class="chip">Postman</span><span class="chip">SQL Server</span><span class="chip">MySQL</span><span class="chip">RabbitMQ</span><span class="chip">Git</span><span class="chip">GitLab CI</span><span class="chip">GitHub Actions</span><span class="chip">Docker</span><span class="chip">Linux</span></div></div>
       <div class="trow"><span class="label">Management</span><div><span class="chip">Jira</span><span class="chip">Zephyr Scale</span><span class="chip">Confluence</span><span class="chip">Linear</span><span class="chip">Notion</span></div></div>
     </div>
